@@ -10,6 +10,4 @@ How to run locally:
 2. source venv/bin/activate   # Windows: venv\Scripts\activate
 3. pip install -r requirements.txt
 4. python app.py
-5. Open http://127.0.0.1:7860
-
-Note: MAX_DOCS in app.py is set to 200 by default. Lower to 100 if Hugging Face build times out.
+5. Monitor your browser or Open http://127.0.0.1:7860 (if it does not open automatically)
