@@ -1,0 +1,40 @@
+# --- Python virtual environment ---
+venv/
+.env/
+env/
+
+# --- Python bytecode and cache files ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- Operating system / IDE files ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# --- Model or embedding data (not needed for repo) ---
+chroma_db/
+*.joblib
+*.pkl
+*.bin
+*.h5
+*.pt
+
+# --- Hugging Face / Gradio temporary files ---
+gradio_cached_examples/
+tmp/
+logs/
+
+# --- Notebook checkpoints (if any) ---
+.ipynb_checkpoints/
+
+# --- Other large or generated data ---
+*.csv
+*.tsv
+*.json
+*.zip
+*.gz
+data/
